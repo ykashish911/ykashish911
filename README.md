@@ -83,11 +83,7 @@
 
 ---
 
-<p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=7C3AED"/>
-
-</p>
 
 <!-- ========================= FOOTER ========================= -->
 
